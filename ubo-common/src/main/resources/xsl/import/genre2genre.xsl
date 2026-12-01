@@ -115,7 +115,7 @@
       <xsl:when test="$genre='misc'">book</xsl:when>
       <xsl:when test="$genre='unpublished'">book</xsl:when>
       <xsl:when test="$genre='dataset'">research_data</xsl:when>
-      <xsl:when test="$genre='other'">book</xsl:when>
+      <xsl:when test="$genre='other'">other</xsl:when>
       <xsl:when test="$genre='preprint'">preprint</xsl:when>
       <xsl:when test="$genre='software'">software</xsl:when>
     </xsl:choose>

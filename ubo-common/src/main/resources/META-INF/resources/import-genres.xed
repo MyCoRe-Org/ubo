@@ -106,6 +106,14 @@
   <xed:template id="genre.preprint">
     <xed:include ref="genre.article" />  
   </xed:template>
+  
+  <xed:template id="genre.data_paper">
+    <xed:include uri="webapp:import-genres.xed" ref="genre.article" />  
+  </xed:template>
+ 
+  <xed:template id="genre.blog_entry">
+    <xed:include uri="webapp:import-genres.xed" ref="genre.article" />  
+  </xed:template>
       
   <xed:template id="genre.entry">
     <xed:include ref="title" />
@@ -215,6 +223,11 @@
   <xed:template id="genre.special_issue">
     <xed:include ref="genre.collection" /> 
   </xed:template>
+  
+  <xed:template id="genre.exhibition_catalogue">
+    <xed:include ref="genre.book"/>
+  </xed:template>
+  
   
   <xed:template id="genre.workingpaper">
    <xed:include ref="genre.book" /> 
@@ -384,5 +397,9 @@
   <xed:template id="host.lexicon.linked">
     <xed:include ref="pages" />
   </xed:template>  
+  
+  <xed:template id="genre.others">
+    <xed:include uri="webapp:import-genres.xed" ref="genre.article" />  
+  </xed:template>
   
 </xed:template>
